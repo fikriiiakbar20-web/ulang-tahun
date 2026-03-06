@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Selamat Ulang Tahun</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    color:white;
+    overflow:hidden;
+    text-align:center;
+}
+
+.container{
+    z-index:2;
+}
+
+h1{
+    font-size:50px;
+    animation: glow 2s infinite alternate;
+}
+
+p{
+    font-size:20px;
+}
+
+img{
+    width:250px;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 0 20px rgba(255,255,255,0.7);
+}
+
+@keyframes glow{
+    from{ text-shadow:0 0 10px yellow;}
+    to{ text-shadow:0 0 25px orange;}
+}
+
+/* kembang api */
+
+.firework{
+    position:absolute;
+    width:5px;
+    height:5px;
+    background:transparent;
+    border-radius:50%;
+    box-shadow:
+    0 -120px red,
+    120px 0 blue,
+    -120px 0 yellow,
+    0 120px lime,
+    85px -85px cyan,
+    -85px -85px pink,
+    85px 85px orange,
+    -85px 85px purple;
+    animation: explode 1.5s infinite;
+}
+
+.firework:nth-child(2){
+    top:20%;
+    left:30%;
+    animation-delay:0.5s;
+}
+
+.firework:nth-child(3){
+    top:70%;
+    left:70%;
+    animation-delay:1s;
+}
+
+@keyframes explode{
+    0%{
+        transform: scale(0.2);
+        opacity:1;
+    }
+    100%{
+        transform: scale(1.2);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="firework"></div>
+<div class="firework"></div>
+<div class="firework"></div>
+
+<div class="container">
+    <h1>🎉 Selamat Ulang Tahun 🎉</h1>
+    <p>Semoga panjang umur, sehat selalu, dan semua impianmu tercapai!</p>
+
+    <!-- GANTI FOTO DI BAWAH -->
+    <img src="foto.jpg" alt="Foto Ulang Tahun">
+
+</div>
+
+</body>
+</html>
